@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TwinLink</string>
+    <string name="accessibility_service_label">TwinLink Hotspot Controller</string>
+    <string name="accessibility_service_description">Allows TwinLink on your SIM phone (A30s) to open Mobile Hotspot settings and toggle the Hotspot switch when commanded remotely from your Viewer phone (A34).</string>
+</resources>

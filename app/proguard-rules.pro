@@ -1,0 +1,2 @@
+-keepclassmembers class com.twinlink.app.data.model.** { *; }
+-keep class com.twinlink.app.IShizukuHotspotService** { *; }
